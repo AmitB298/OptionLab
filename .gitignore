@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+.pnpm-store/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Build/Logs
+dist/
+build/
+*.log
+logs/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
